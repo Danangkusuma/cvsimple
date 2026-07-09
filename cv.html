@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curriculum Vitae — Danang Widi Kusuma</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ["Playfair Display", "Georgia", "serif"],
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            colors: {
+              warm: {
+                50: "#FAF9F5",
+                100: "#F4F2EB",
+                200: "#E9E6D9",
+                800: "#2C2B28",
+                900: "#1C1B19",
+              },
+              accent: {
+                DEFAULT: "#706C61",
+                dark: "#524E45",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./css/cv.css" />
+  </head>
+  <body class="bg-warm-50 text-warm-900 dark:bg-warm-900 dark:text-warm-50">
+    <nav
+      class="no-print sticky top-0 z-50 border-b border-warm-200/80 bg-warm-50/80 backdrop-blur-md dark:border-warm-800 dark:bg-warm-900/80"
+    >
+      <div
+        class="mx-auto flex max-w-4xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8"
+      >
+        <div class="flex items-center gap-2">
+          <span class="h-3 w-3 rounded-full bg-accent"></span>
+          <span class="text-sm font-semibold uppercase tracking-[0.25em]"
+            >Danang Widi Kusuma</span
+          >
+        </div>
+        <button
+          onclick="toggleDarkMode()"
+          class="rounded-full p-2 transition hover:bg-warm-100 dark:hover:bg-warm-800"
+          aria-label="Toggle dark mode"
+        >
+          <svg
+            id="sun-icon"
+            class="hidden h-5 w-5 text-amber-400"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 3v2m0 14v2m9-9h-2M5 12H3m12.364 6.364l-1.414-1.414M8.05 8.05 6.636 6.636m8.728 0-1.414 1.414M8.05 15.95l-1.414 1.414"
+            />
+            <circle cx="12" cy="12" r="4" />
+          </svg>
+          <svg
+            id="moon-icon"
+            class="h-5 w-5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M20 15.354A9 9 0 1 1 8.646 3.646 8.999 8.999 0 0 0 20 15.354Z"
+            />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div
+      id="toast"
+      class="no-print pointer-events-none fixed bottom-6 right-6 z-50 flex items-center gap-3 rounded-lg bg-warm-900 px-5 py-3 text-sm font-medium text-warm-50 opacity-0 translate-y-20 shadow-xl transition-all duration-300 dark:bg-warm-100 dark:text-warm-900"
+    >
+      <svg
+        class="h-5 w-5 text-emerald-500"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="m5 13 4 4L19 7"
+        />
+      </svg>
+      <span id="toast-text">Berhasil disalin!</span>
+    </div>
+
+    <main id="top" class="px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+      <div
+        class="page-shell mx-auto rounded-2xl border border-warm-200 bg-white/90 p-6 shadow-sm print-card sm:p-8 lg:p-12 dark:border-warm-800 dark:bg-warm-800/20"
+      >
+        <header
+          class="flex flex-col gap-8 border-b border-warm-200 pb-8 dark:border-warm-800 md:flex-row md:items-start md:justify-between"
+        >
+          <div class="max-w-2xl space-y-3">
+            <h1
+              class="serif-title text-4xl font-semibold tracking-tight sm:text-5xl"
+            >
+              Danang Widi Kusuma
+            </h1>
+            <p
+              class="text-sm font-semibold uppercase tracking-[0.35em] text-accent dark:text-warm-200"
+            >
+              Junior Machine Learning Engineer / Data Scientist
+            </p>
+            <p class="text-sm leading-7 text-warm-800 dark:text-warm-200">
+              Berfokus pada pengembangan model prediktif, arsitektur deep
+              learning, serta otomasi pipeline data untuk menghasilkan solusi
+              kecerdasan buatan yang andal.
+            </p>
+          </div>
+
+          <div
+            class="w-full rounded-xl border border-warm-200 bg-warm-50 p-4 font-mono text-xs dark:border-warm-800 dark:bg-warm-800/40 md:max-w-[20rem]"
+          >
+            <div
+              class="flex items-center justify-between gap-3 border-b border-warm-200 py-2 dark:border-warm-800"
+              onclick="copyContact('danangkusuma215@gmail.com', 'Email')"
+            >
+              <span class="text-warm-800 dark:text-warm-200">Email</span>
+              <span
+                class="flex items-center gap-1 font-medium text-warm-900 hover:underline dark:text-warm-50"
+                >danangkusuma215@gmail.com</span
+              >
+            </div>
+            <div
+              class="flex items-center justify-between gap-3 border-b border-warm-200 py-2 dark:border-warm-800"
+              onclick="copyContact('+62895810110106', 'No. Telepon')"
+            >
+              <span class="text-warm-800 dark:text-warm-200">Telepon</span>
+              <span
+                class="flex items-center gap-1 font-medium text-warm-900 hover:underline dark:text-warm-50"
+                >+62 895-8101-10106</span
+              >
+            </div>
+            <div
+              class="flex items-center justify-between gap-3 border-b border-warm-200 py-2 dark:border-warm-800"
+            >
+              <span class="text-warm-800 dark:text-warm-200">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/danang-widi-kusuma"
+                target="_blank"
+                rel="noreferrer"
+                class="flex items-center gap-1 font-medium text-warm-900 hover:underline dark:text-warm-50"
+                >danang-widi-kusuma</a
+              >
+            </div>
+            <div class="flex items-center justify-between gap-3 py-2">
+              <span class="text-warm-800 dark:text-warm-200">Lokasi</span>
+              <span class="font-medium text-warm-900 dark:text-warm-50"
+                >Semarang, ID</span
+              >
+            </div>
+          </div>
+        </header>
+
+        <section
+          class="space-y-4 border-b border-warm-200 py-8 dark:border-warm-800"
+        >
+          <div class="flex items-center gap-4">
+            <h2
+              class="text-xs font-bold uppercase tracking-[0.3em] text-accent dark:text-warm-200"
+            >
+              Ringkasan Profesional
+            </h2>
+            <div class="h-px flex-1 bg-warm-200 dark:bg-warm-800"></div>
+          </div>
+          <p
+            class="serif-title text-base leading-8 text-warm-800 dark:text-warm-200 sm:text-lg"
+          >
+            Junior Machine Learning Engineer dengan pengalaman praktis dalam
+            pemrosesan data, pelatihan model kecerdasan buatan, serta
+            pemeliharaan sistem prediksi yang stabil, akurat, dan mudah
+            dikelola.
+          </p>
+        </section>
+
+        <section
+          class="space-y-6 border-b border-warm-200 py-8 dark:border-warm-800"
+        >
+          <div class="flex items-center gap-4">
+            <h2
+              class="text-xs font-bold uppercase tracking-[0.3em] text-accent dark:text-warm-200"
+            >
+              Pengalaman Kerja
+            </h2>
+            <div class="h-px flex-1 bg-warm-200 dark:bg-warm-800"></div>
+          </div>
+          <div class="space-y-8">
+            <article
+              class="relative space-y-3 border-l border-warm-200 pl-6 dark:border-warm-800"
+            >
+              <div class="timeline-dot"></div>
+              <div
+                class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between"
+              >
+                <div>
+                  <h3
+                    class="text-base font-semibold text-warm-900 dark:text-warm-50"
+                  >
+                    Freelance Design UI dan UX (Fokus Aplikasi Mobile dan Web)
+                  </h3>
+                </div>
+                <span
+                  class="w-max rounded bg-warm-100 px-2.5 py-1 font-mono text-[11px] text-warm-800 dark:bg-warm-800 dark:text-warm-100"
+                  >Jan 2023 – Agust 2025</span
+                >
+              </div>
+              <ul
+                class="list-disc space-y-1 pl-5 text-sm leading-7 text-warm-800 dark:text-warm-200"
+              >
+                <li>
+                  Mengumpulkan dan menganalisis kebutuhan pengguna untuk
+                  merancang antarmuka yang intuitif dan responsif.
+                </li>
+                <li>
+                  Membuat prototipe interaktif dan wireframe untuk
+                  memvisualisasikan alur pengguna dan desain UI.
+                </li>
+                <li>
+                  Berkolaborasi dengan pengembang untuk memastikan implementasi
+                  desain yang konsisten dan berkualitas tinggi.
+                </li>
+              </ul>
+              <div class="pt-1">
+                <button
+                  onclick="toggleDetail('detail-job-1')"
+                  class="flex items-center gap-1 text-sm font-semibold text-accent hover:underline dark:text-warm-200"
+                >
+                  <span id="label-job-1">Tampilkan Studi Kasus Teknis</span>
+                  <svg
+                    id="arrow-job-1"
+                    class="h-4 w-4 transition-transform"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="m19 9-7 7-7-7"
+                    />
+                  </svg>
+                </button>
+                <div
+                  id="detail-job-1"
+                  class="mt-3 hidden rounded-lg border border-warm-200 bg-warm-50 p-4 text-sm text-warm-800 dark:border-warm-800 dark:bg-warm-800/20 dark:text-warm-200"
+                >
+                  <strong class="text-warm-900 dark:text-warm-50"
+                    >Studi Kasus:</strong
+                  >
+                  merancang antarmuka aplikasi mobile untuk platform e-commerce
+                  yang meningkatkan pengalaman pengguna dan konversi penjualan.
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="space-y-4 border-b border-warm-200 py-8 dark:border-warm-800"
+        >
+          <div class="flex items-center gap-4">
+            <h2
+              class="text-xs font-bold uppercase tracking-[0.3em] text-accent dark:text-warm-200"
+            >
+              Pendidikan
+            </h2>
+            <div class="h-px flex-1 bg-warm-200 dark:bg-warm-800"></div>
+          </div>
+          <div
+            class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between"
+          >
+            <div>
+              <h3
+                class="text-base font-semibold text-warm-900 dark:text-warm-50"
+              >
+                S1 Teknik Informatika
+              </h3>
+              <p class="text-sm text-warm-800 dark:text-warm-200">
+                Universitas Semarang (USM)
+              </p>
+            </div>
+            <span
+              class="w-max rounded bg-warm-100 px-2.5 py-1 font-mono text-[11px] text-warm-800 dark:bg-warm-800 dark:text-warm-100"
+              >2022 – Sekarang (2026)</span
+            >
+            <div>
+              <h3
+                class="text-base font-semibold text-warm-900 dark:text-warm-50"
+              >
+                Teknik Jaringan dan Komputer
+              </h3>
+              <p class="text-sm text-warm-800 dark:text-warm-200">
+                Smk Asshodiqiyah Semarang
+              </p>
+            </div>
+            <span
+              class="w-max rounded bg-warm-100 px-2.5 py-1 font-mono text-[11px] text-warm-800 dark:bg-warm-800 dark:text-warm-100"
+              >2020 – 2023</span
+            >
+          </div>
+        </section>
+
+        <section
+          class="space-y-4 border-b border-warm-200 py-8 dark:border-warm-800"
+        >
+          <div class="flex items-center gap-4">
+            <h2
+              class="text-xs font-bold uppercase tracking-[0.3em] text-accent dark:text-warm-200"
+            >
+              Dokumen & Sertifikat
+            </h2>
+            <div class="h-px flex-1 bg-warm-200 dark:bg-warm-800"></div>
+          </div>
+          <div
+            id="gallery-container"
+            class="grid grid-cols-1 gap-6 sm:grid-cols-2"
+          ></div>
+        </section>
+
+        <section class="space-y-6 py-8">
+          <div
+            class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <div class="flex items-center gap-4">
+              <h2
+                class="text-xs font-bold uppercase tracking-[0.3em] text-accent dark:text-warm-200"
+              >
+                Keahlian
+              </h2>
+              <div class="h-px flex-1 bg-warm-200 dark:bg-warm-800"></div>
+            </div>
+            <div
+              class="no-print flex items-center gap-1 rounded-lg bg-warm-100 p-1 text-xs dark:bg-warm-800"
+            >
+              <button
+                id="btn-skill-all"
+                onclick="filterSkills('all')"
+                class="rounded bg-warm-900 px-3 py-1 font-semibold text-warm-50 shadow-sm dark:bg-warm-100 dark:text-warm-900"
+              >
+                Semua
+              </button>
+              <button
+                id="btn-skill-hard"
+                onclick="filterSkills('hard')"
+                class="rounded px-3 py-1 font-semibold text-warm-800 transition hover:bg-warm-50 dark:text-warm-200 dark:hover:bg-warm-900"
+              >
+                Hard
+              </button>
+              <button
+                id="btn-skill-soft"
+                onclick="filterSkills('soft')"
+                class="rounded px-3 py-1 font-semibold text-warm-800 transition hover:bg-warm-50 dark:text-warm-200 dark:hover:bg-warm-900"
+              >
+                Soft
+              </button>
+              <button
+                id="btn-skill-tools"
+                onclick="filterSkills('tools')"
+                class="rounded px-3 py-1 font-semibold text-warm-800 transition hover:bg-warm-50 dark:text-warm-200 dark:hover:bg-warm-900"
+              >
+                Tools
+              </button>
+            </div>
+          </div>
+          <div id="skills-grid" class="flex flex-wrap gap-2">
+            <span
+              data-type="hard"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-emerald-500"></span
+              >Python</span
+            >
+            <span
+              data-type="soft"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-emerald-500"></span
+              >TensorFlow</span
+            >
+            <span
+              data-type="hard"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-emerald-500"></span>SQL &
+              Data Preprocessing</span
+            >
+            <span
+              data-type="hard"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-emerald-500"></span>HTML &
+              CSS</span
+            >
+            <span
+              data-type="soft"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-emerald-500"></span
+              >Figma</span
+            >
+            <span
+              data-type="tools"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-amber-500"></span
+              >Jupyter</span
+            >
+
+            <span
+              data-type="tools"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-amber-500"></span>Google
+              Colab</span
+            >
+            <span
+              data-type="tools"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-amber-500"></span>Git</span
+            >
+            <span
+              data-type="soft"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-sky-500"></span>Komunikasi
+              Teknis</span
+            >
+            <span
+              data-type="hard"
+              class="skill-badge flex items-center gap-2 rounded-full border border-warm-200 bg-warm-50 px-3 py-1.5 text-xs text-warm-900 transition-all dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50"
+              ><span class="h-2 w-2 rounded-full bg-sky-500"></span>Problem
+              Solving</span
+            >
+          </div>
+        </section>
+
+        <section
+          class="space-y-6 border-b border-warm-200 py-8 dark:border-warm-800"
+        >
+          <div class="flex items-center gap-4">
+            <h2
+              class="text-xs font-bold uppercase tracking-[0.3em] text-accent dark:text-warm-200"
+            >
+              Hubungi Saya
+            </h2>
+            <div class="h-px flex-1 bg-warm-200 dark:bg-warm-800"></div>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-3">
+            <a
+              href="mailto:danangkusuma215@gmail.com"
+              class="rounded-2xl border border-warm-200 bg-warm-50 p-4 text-sm font-medium text-warm-900 transition hover:border-warm-300 hover:bg-warm-100 dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50 dark:hover:bg-warm-700"
+            >
+              <p class="font-semibold">Email</p>
+              <p>danangkusuma215@gmail.com</p>
+            </a>
+            <a
+              href="tel:+62895810110106"
+              class="rounded-2xl border border-warm-200 bg-warm-50 p-4 text-sm font-medium text-warm-900 transition hover:border-warm-300 hover:bg-warm-100 dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50 dark:hover:bg-warm-700"
+            >
+              <p class="font-semibold">Telepon</p>
+              <p>+62 895-8101-10106</p>
+            </a>
+            <a
+              href="https://linkedin.com/in/danang-widi-kusuma"
+              target="_blank"
+              rel="noreferrer"
+              class="rounded-2xl border border-warm-200 bg-warm-50 p-4 text-sm font-medium text-warm-900 transition hover:border-warm-300 hover:bg-warm-100 dark:border-warm-800 dark:bg-warm-800/40 dark:text-warm-50 dark:hover:bg-warm-700"
+            >
+              <p class="font-semibold">LinkedIn</p>
+              <p>linkedin.com/in/danang-widi-kusuma</p>
+            </a>
+          </div>
+        </section>
+
+        <footer
+          class="mt-10 text-center text-sm text-warm-500 dark:text-warm-400"
+        >
+          <p>© 2026 Danang Widi Kusuma. Dibuat dengan profesional.</p>
+        </footer>
+      </div>
+    </main>
+
+    <script src="./js/cv.js"></script>
+  </body>
+</html>

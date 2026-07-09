@@ -1,0 +1,45 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #faf9f5;
+  color: #1c1b19;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.serif-title {
+  font-family: "Playfair Display", serif;
+}
+
+.page-shell {
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -5.5px;
+  top: 0.35rem;
+  height: 0.75rem;
+  width: 0.75rem;
+  border-radius: 9999px;
+  background-color: #706c61;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-card {
+    box-shadow: none !important;
+    border-color: #e9e6d9 !important;
+  }
+}
